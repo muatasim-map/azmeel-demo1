@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #1A438B;
+  --color-brand-navy-dark: #0E2247;
+  --color-brand-orange: #F58A27;
+  --color-brand-amber: #B45309;
+  --color-brand-teal: #0E7490;
+  --color-whatsapp-green: #15803D;
+
+  --color-light-primary: #1A438B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EBF1FA;
+  --color-light-on-primary-container: #0E2247;
+  --color-light-secondary: #0E7490;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E0F2FE;
+  --color-light-on-secondary-container: #0C4A6E;
+  --color-light-promo-container: #FFF4EB;
+  --color-light-on-promo-container: #7C2D12;
+  --color-light-background: #F4F6FA;
+  --color-light-on-background: #0F172A;
+  --color-light-surface: #F4F6FA;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F8FAFC;
+  --color-light-surface-container: #EEF2F7;
+  --color-light-surface-container-high: #E2E8F0;
+  --color-light-on-surface: #0F172A;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #CBD5E1;
+  --color-light-inverse-surface: #0E2247;
+  --color-light-inverse-on-surface: #F8FAFC;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "DM Sans", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: var(--color-light-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #CBD5E1 transparent;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #1A438B;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
